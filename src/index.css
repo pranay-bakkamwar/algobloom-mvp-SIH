@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small custom styles */
+.chat-container {
+  max-height: 62vh;
+  overflow-y: auto;
+}
